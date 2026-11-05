@@ -7,12 +7,10 @@ const CONFIG = {
     name: "دانیال کریمی",
     title: "متخصص هوش مصنوعی و یادگیری ماشین",
     heroBadge: "هوش مصنوعی & پردازش تصویر / NLP",
-    // متن Hero (این را ویرایش کن)
     heroDescription: "طراح و توسعه‌دهنده مدلهای یادگیری عمیق، شبکه‌های مولد و سیستم‌های بینایی ماشین جهت حل مسائل پیچیده صنعتی.",
-    // متن بخش درباره من (این را ویرایش کن)
     aboutText: "من دانیال کریمی هستم، پژوهشگر و مهندس هوش مصنوعی با تمرکز بر توسعه الگوریتم‌های یادگیری عمیق، پردازش زبان طبیعی (NLP) و بینایی ماشین. علاقه شدید من به پیاده‌سازی مدل‌های مدرن مانند Transformerها و شبکه‌های مولد (GANs) در محیط‌های عملیاتی واقعی است. همواره در تلاش برای بهینه‌سازی مدل‌ها (MLOps) جهت کارایی بالاتر در مقیاس صنعتی هستم.",
 
-    // لیست مهارت‌ها به همراه درصد تسلط (این را ویرایش کن)
+    // لیست مهارت‌ها به همراه درصد تسلط
     skills: [
         { name: "Python", level: 95 },
         { name: "PyTorch", level: 90 },
@@ -24,11 +22,10 @@ const CONFIG = {
         { name: "Git & Linux", level: 85 }
     ],
 
-    // لینک‌های شبکه اجتماعی و تماس (این را ویرایش کن)
+    // لینک‌های شبکه اجتماعی و تماس (بدون لینکدین)
     contact: {
         email: "danialmsj1@gmail.com",
-        github: "https://github.com/toni618",
-        linkedin: "https://linkedin.com/in/danial-karimi-ai"
+        github: "https://github.com/toni618"
     },
 
     // تنظیمات گیت‌هاب
@@ -84,13 +81,12 @@ function initializeContent() {
         });
     }
 
-    // رندر راه ارتباطی
+    // رندر راه ارتباطی (بدون دکمه لینکدین)
     const contactContainer = document.getElementById('contact-links-container');
     if (contactContainer) {
         contactContainer.innerHTML = `
             <a href="mailto:${CONFIG.contact.email}" class="btn btn-secondary">ایمیل: ${escapeHTML(CONFIG.contact.email)}</a>
             <a href="${CONFIG.contact.github}" target="_blank" rel="noopener" class="btn btn-secondary">گیت‌هاب</a>
-            <a href="${CONFIG.contact.linkedin}" target="_blank" rel="noopener" class="btn btn-secondary">لینکدین</a>
         `;
     }
 }
