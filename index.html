@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دانیال کریمی | متخصص هوش مصنوعی و یادگیری ماشین</title>
+
+    <!-- Google Fonts: Vazirmatn -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+    <!-- CSS stylesheet -->
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- CDN Libraries (Pinned Versions) -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked@12.0.0/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.0.9/dist/purify.min.js"></script>
+
+    <!-- Three.js with Importmap -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.162.0/build/three.module.js"
+        }
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- 3D Canvas Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Main Navigation -->
+    <nav class="navbar glass">
+        <div class="nav-brand" id="nav-brand-text">دانیال کریمی</div>
+        <ul class="nav-links">
+            <li><a href="#hero">خانه</a></li>
+            <li><a href="#about">درباره من</a></li>
+            <li><a href="#projects">پروژه‌ها</a></li>
+            <li><a href="#skills">مهارت‌ها</a></li>
+            <li><a href="#contact">تماس</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main class="container">
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content glass-card">
+                <span class="badge" id="hero-badge">هوش مصنوعی & یادگیری ماشین</span>
+                <h1 id="hero-name" class="glitch-text">دانیال کریمی</h1>
+                <h2 id="hero-title" class="gradient-text">--</h2>
+                <p id="hero-description" class="hero-desc">--</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary" id="btn-projects-text">مشاهده پروژه‌ها</a>
+                    <a href="#contact" class="btn btn-secondary" id="btn-contact-text">ارتباط با من</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <h2 class="section-title gradient-text" id="about-heading">درباره من</h2>
+            <div class="glass-card about-card">
+                <p id="about-text" class="about-paragraph">--</p>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2 class="section-title gradient-text" id="projects-heading">پروژه‌های گیت‌هاب</h2>
+
+            <!-- Controls: Filter & Sort -->
+            <div class="controls-bar glass-card">
+                <div class="control-group">
+                    <label for="language-filter">زبان برنامه‌نویسی:</label>
+                    <select id="language-filter" class="custom-select">
+                        <option value="all">همه</option>
+                    </select>
+                </div>
+                <div class="control-group">
+                    <label for="sort-select">مرتب‌سازی:</label>
+                    <select id="sort-select" class="custom-select">
+                        <option value="pushed">جدیدترین به روزرسانی</option>
+                        <option value="stars">بیشترین ستاره</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Projects Grid / Loading / Error Container -->
+            <div id="projects-container" class="projects-grid">
+                <!-- Skeletons, Error, or Cards will be rendered dynamically -->
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <h2 class="section-title gradient-text" id="skills-heading">مهارت‌های تخصصی</h2>
+            <div class="skills-grid" id="skills-container">
+                <!-- Dynamic Skill Bars -->
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <h2 class="section-title gradient-text" id="contact-heading">راه ارتباطی</h2>
+            <div class="glass-card contact-card">
+                <p class="contact-desc">برای همکاری در پروژه‌های تحقیقاتی، توسعه سیستم‌های AI و مشاوره تماس بگیرید.</p>
+                <div class="contact-links" id="contact-links-container">
+                    <!-- Dynamic Contact Links -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p id="footer-text">تمامی حقوق محفوظ است © دانیال کریمی</p>
+    </footer>
+
+    <!-- README Modal -->
+    <div id="readme-modal" class="modal-overlay hidden" aria-hidden="true">
+        <div class="modal-content glass-card">
+            <button id="modal-close" class="modal-close-btn" aria-label="بستن">&times;</button>
+            <div id="modal-body" class="markdown-body">
+                <!-- Parsed README goes here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Application Logic (ES Module) -->
+    <script type="module" src="./script.js"></script>
+</body>
+</html>
