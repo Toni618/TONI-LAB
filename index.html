@@ -3,11 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090d18">
-  <meta name="description" content="Danial Karimi – Software Developer focused on Python, Django, SQL and AI. Bilingual portfolio in German and Persian.">
-  <meta property="og:title" content="Danial Karimi | Software Developer">
-  <meta property="og:description" content="Python · Django · SQL · Git · AI">
-  <title>Danial Karimi | Software Developer</title>
+  <meta name="theme-color" content="#101715">
+  <meta name="description" content="Danial Karimi — unabhängiger Softwareentwickler. Python, Django, Datenbanken und KI. Projekte, Lernweg und technische Experimente.">
+  <meta property="og:title" content="Danial Karimi — Softwareentwickler">
+  <meta property="og:description" content="Ich baue Software, lerne durch Experimente und entwickle Schritt für Schritt in Richtung KI.">
+  <meta property="og:type" content="website">
+  <title>Danial Karimi — Softwareentwickler & KI-Lernender</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -17,114 +18,121 @@
 <body>
   <div class="noise"></div>
   <header class="topbar">
-    <a class="brand" href="#home" aria-label="TONI LAB home"><span class="brand-mark">T.</span><span>TONI<span class="muted">/</span>LAB</span></a>
-    <nav class="nav" aria-label="Main navigation">
-      <a href="#about" data-i18n="navAbout">About</a>
-      <a href="#skills" data-i18n="navSkills">Skills</a>
-      <a href="#projects" data-i18n="navProjects">Projects</a>
-      <a href="#roadmap" data-i18n="navJourney">Journey</a>
-      <a href="#contact" data-i18n="navContact">Contact</a>
+    <a class="wordmark" href="#top" aria-label="Danial Karimi Startseite"><span class="mark">D<span>.</span></span><span>TONI<span class="wordmark-dash">/</span>LAB</span></a>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="#about" data-i18n="nav_about">Über mich</a>
+      <a href="#work" data-i18n="nav_work">Projekte</a>
+      <a href="#path" data-i18n="nav_path">Lernweg</a>
+      <a href="#contact" data-i18n="nav_contact">Kontakt</a>
     </nav>
-    <button class="lang-btn" id="langToggle" type="button" aria-label="Change language">فا</button>
+    <div class="top-actions">
+      <span class="availability"><i></i><span data-i18n="open_to_learn">Offen für Lernen</span></span>
+      <button class="lang-switch" id="lang-switch" type="button" aria-label="Sprache wechseln">FA</button>
+    </div>
   </header>
 
-  <main>
-    <section class="hero section-wrap" id="home">
+  <main id="top">
+    <section class="hero wrap">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="pulse"></span><span data-i18n="availability">OPEN TO LEARNING & COLLABORATION</span></div>
-        <p class="kicker" data-i18n="hello">HELLO, I'M</p>
-        <h1>Danial<br><span class="gradient">Karimi.</span></h1>
-        <h2 data-i18n="role">Software Developer · Python & AI Enthusiast</h2>
-        <p class="hero-text" data-i18n="intro">I build practical software with Python, Django and SQL, care about clean foundations, and keep expanding toward artificial intelligence.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#projects" data-i18n="viewWork">Explore my work <span>↗</span></a>
-          <a class="button secondary" href="mailto:danialmsj1@gmail.com" data-i18n="contactMe">Contact me</a>
+        <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="hero_eyebrow">PERSÖNLICHES ENTWICKLER-LABOR · DEUTSCHLAND</span></p>
+        <h1><span data-i18n="hero_hi">Ich bin</span><br><span class="hero-name">Danial</span><span class="hero-dot">.</span></h1>
+        <p class="hero-role" data-i18n="hero_role">Softwareentwickler in Entwicklung. Mit Python, Django und einer wachsenden Leidenschaft für künstliche Intelligenz.</p>
+        <p class="hero-intro" data-i18n="hero_intro">Ich lerne, indem ich echte Dinge baue: kleine Experimente, größere Anwendungen und Projekte, die zeigen, wie ich denke und Probleme löse.</p>
+        <div class="hero-cta">
+          <a class="button button-primary" href="#work"><span data-i18n="see_projects">Alle Projekte ansehen</span><b>↘</b></a>
+          <a class="button button-quiet" href="https://github.com/Toni618" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
         </div>
-        <div class="social-row">
-          <a href="https://github.com/Toni618" target="_blank" rel="noopener">GitHub ↗</a>
-          <a href="https://t.me/toni618projects" target="_blank" rel="noopener">Telegram ↗</a>
-          <a href="mailto:danialmsj1@gmail.com">Email ↗</a>
-        </div>
+        <div class="hero-meta"><span>13° / 51°</span><span class="meta-sep"></span><span data-i18n="hero_meta">Neugier als Betriebssystem</span></div>
       </div>
-      <div class="hero-visual" aria-label="Developer profile graphic">
+      <div class="hero-art" aria-label="Abstrakte, animierte Netzwerkvisualisierung">
         <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="core-card">
-          <div class="terminal-top"><i></i><i></i><i></i><span>toni@lab:~</span></div>
-          <div class="terminal-body">
-            <p><span class="term-green">const</span> developer = {</p>
-            <p class="indent">name: <span class="term-gold">"Danial"</span>,</p>
-            <p class="indent">focus: [</p>
-            <p class="indent2"><span class="term-gold">"Python"</span>, <span class="term-gold">"Django"</span>,</p>
-            <p class="indent2"><span class="term-gold">"SQL"</span>, <span class="term-gold">"AI"</span></p>
-            <p class="indent">],</p>
-            <p class="indent">mindset: <span class="term-gold">"Build & learn"</span></p>
-            <p>};</p>
-            <div class="terminal-cursor"></div>
-          </div>
-        </div>
-        <div class="floating-tag tag-python">PYTHON</div>
-        <div class="floating-tag tag-sql">SQL</div>
-        <div class="floating-tag tag-django">DJANGO</div>
+        <div class="orbit orbit-three"></div>
+        <div class="core"><span>TK</span><small>BUILD<br>·<br>LEARN</small></div>
+        <span class="node node-a">PY</span><span class="node node-b">AI</span><span class="node node-c">DB</span>
+        <span class="art-caption">FIG. 01 — THINK / BUILD / ITERATE</span>
       </div>
-      <div class="scroll-note"><span></span><small data-i18n="scroll">SCROLL TO EXPLORE</small></div>
+      <div class="hero-index"><span>01</span><span class="index-rule"></span><span>PORTFOLIO 2026</span></div>
     </section>
 
-    <section class="section-wrap section-block" id="about">
-      <div class="section-heading"><span class="section-index">01 /</span><h2 data-i18n="aboutTitle">Profile</h2></div>
+    <section class="ticker" aria-label="Technologien">
+      <div class="ticker-track"><span>PYTHON</span><b>✳</b><span>DJANGO</span><b>✳</b><span>SQL</span><b>✳</b><span>GIT</span><b>✳</b><span>ARTIFICIAL INTELLIGENCE</span><b>✳</b><span>PYTHON</span><b>✳</b><span>DJANGO</span><b>✳</b><span>SQL</span><b>✳</b><span>GIT</span><b>✳</b><span>ARTIFICIAL INTELLIGENCE</span><b>✳</b></div>
+    </section>
+
+    <section class="section wrap about-section" id="about">
+      <div class="section-kicker"><span>01 /</span><span data-i18n="about_kicker">PROFIL</span></div>
       <div class="about-grid">
-        <div class="about-lead" data-i18n="aboutLead">I’m a software developer building a strong, practical foundation in backend development and modern software engineering.</div>
-        <div class="about-detail">
-          <p data-i18n="aboutText">My core toolkit includes Python, Django, SQL and Git. I enjoy turning ideas into working applications, understanding how systems fit together, and improving through real projects. My current direction is to deepen my engineering skills and progress toward AI development.</p>
+        <div><h2 data-i18n="about_title">Technik verstehen.<br><em>Dinge möglich machen.</em></h2></div>
+        <div class="about-text">
+          <p data-i18n="about_p1">Ich bin Danial Karimi, ein Schüler mit großem Interesse an Softwareentwicklung und künstlicher Intelligenz. Mein aktueller Schwerpunkt liegt auf Python, Django, Datenbanken und sauberer Projektarbeit.</p>
+          <p data-i18n="about_p2">Mich motiviert nicht nur, dass etwas funktioniert — ich möchte verstehen, warum es funktioniert, wie man es verbessert und wie daraus ein nützliches Produkt wird.</p>
           <div class="facts">
-            <div><span class="fact-label" data-i18n="locationLabel">BASE</span><strong data-i18n="location">Germany / International</strong></div>
-            <div><span class="fact-label" data-i18n="focusLabel">CURRENT FOCUS</span><strong data-i18n="focus">Backend · Databases · AI</strong></div>
-            <div><span class="fact-label">GITHUB</span><strong>@Toni618</strong></div>
+            <div><span class="fact-label" data-i18n="fact_location">STANDORT</span><strong data-i18n="fact_location_value">Deutschland / Iran</strong></div>
+            <div><span class="fact-label" data-i18n="fact_focus">FOKUS</span><strong>Python · Django · AI</strong></div>
+            <div><span class="fact-label" data-i18n="fact_goal">LANGFRISTIGES ZIEL</span><strong data-i18n="fact_goal_value">Informatik / KI studieren</strong></div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section-wrap section-block" id="skills">
-      <div class="section-heading"><span class="section-index">02 /</span><h2 data-i18n="skillsTitle">Technical toolkit</h2></div>
-      <p class="section-subtitle" data-i18n="skillsIntro">A focused skill set built around practical software development. No artificial skill percentages—just technologies I work with and continue to strengthen.</p>
-      <div class="skills-grid">
-        <article class="skill-card featured"><div class="skill-icon">Py</div><div><h3>Python</h3><p data-i18n="pythonDesc">Programming fundamentals, application logic, scripting and problem solving.</p></div><span class="skill-type">CORE</span></article>
-        <article class="skill-card"><div class="skill-icon">Dj</div><div><h3>Django</h3><p data-i18n="djangoDesc">Backend application development and structured web projects.</p></div><span class="skill-type">BACKEND</span></article>
-        <article class="skill-card"><div class="skill-icon">DB</div><div><h3>SQL</h3><p data-i18n="sqlDesc">Working with relational data, queries and database concepts.</p></div><span class="skill-type">DATA</span></article>
-        <article class="skill-card"><div class="skill-icon">Git</div><div><h3>Git & GitHub</h3><p data-i18n="gitDesc">Version control, repositories, commits and collaborative workflows.</p></div><span class="skill-type">WORKFLOW</span></article>
-        <article class="skill-card"><div class="skill-icon">⌘</div><div><h3 data-i18n="problemTitle">Problem Solving</h3><p data-i18n="problemDesc">Breaking down tasks, debugging and building solutions step by step.</p></div><span class="skill-type">METHOD</span></article>
-        <article class="skill-card learning"><div class="skill-icon">AI</div><div><h3 data-i18n="aiTitle">Artificial Intelligence</h3><p data-i18n="aiDesc">An active learning direction: exploring AI concepts and practical applications.</p></div><span class="skill-type" data-i18n="learning">IN PROGRESS</span></article>
+    <section class="section work-section" id="work">
+      <div class="wrap">
+        <div class="section-kicker"><span>02 /</span><span data-i18n="work_kicker">PROJEKTARCHIV</span></div>
+        <div class="work-heading">
+          <div><h2 data-i18n="work_title">Alles, was ich<br><em>gebaut habe.</em></h2></div>
+          <p data-i18n="work_desc">Kein künstliches „Best of“. Hier erscheinen alle öffentlichen Repositories meines GitHub-Accounts — vom kleinen Experiment bis zur größeren Anwendung.</p>
+        </div>
+        <div class="repo-toolbar">
+          <div class="repo-count"><strong id="repo-count">—</strong><span data-i18n="repo_count_label">öffentliche Repositories</span></div>
+          <div class="repo-tools">
+            <label class="search-box"><span>⌕</span><input id="repo-search" type="search" data-i18n-placeholder="search_placeholder" placeholder="Projekt suchen …" aria-label="Projekte suchen"></label>
+            <select id="repo-sort" aria-label="Sortieren"><option value="updated" data-i18n="sort_updated">Zuletzt aktualisiert</option><option value="created" data-i18n="sort_created">Neueste zuerst</option><option value="stars" data-i18n="sort_stars">Meiste Stars</option><option value="name" data-i18n="sort_name">Name A–Z</option></select>
+          </div>
+        </div>
+        <div id="repo-status" class="repo-status" role="status" data-i18n="loading">GitHub-Projekte werden geladen …</div>
+        <div id="repo-grid" class="repo-grid"></div>
+        <p class="repo-footnote" data-i18n="repo_note">Die Liste wird live über die öffentliche GitHub-API geladen. Angezeigt werden öffentliche Repositories von Toni618; private Projekte sind nicht sichtbar.</p>
+        <a class="all-github" href="https://github.com/Toni618?tab=repositories" target="_blank" rel="noreferrer"><span data-i18n="github_all">Alle Repositories auf GitHub öffnen</span><b>↗</b></a>
       </div>
     </section>
 
-    <section class="section-wrap section-block" id="projects">
-      <div class="section-heading"><span class="section-index">03 /</span><h2 data-i18n="projectsTitle">Selected projects</h2></div>
-      <div class="projects-intro">
-        <p data-i18n="projectsIntro">A selection of personal development work. Open each repository to review its code, documentation and current implementation.</p>
-        <a class="text-link" href="https://github.com/Toni618?tab=repositories" target="_blank" rel="noopener" data-i18n="allRepos">All repositories ↗</a>
+    <section class="section wrap path-section" id="path">
+      <div class="section-kicker"><span>03 /</span><span data-i18n="path_kicker">LERNWEG</span></div>
+      <div class="path-grid">
+        <h2 data-i18n="path_title">Noch am Anfang.<br><em>Mit klarem Kurs.</em></h2>
+        <div class="path-content">
+          <p data-i18n="path_intro">Ich sehe Lernen als langfristiges Projekt. Mein Ziel ist es, eine solide Grundlage in Informatik aufzubauen und mich Schritt für Schritt auf ein späteres Studium in Deutschland vorzubereiten.</p>
+          <div class="path-item"><span class="path-number">01</span><div><h3 data-i18n="path_1_title">Fundament festigen</h3><p data-i18n="path_1_desc">Python, Django, SQL, Algorithmen, Datenstrukturen und Software-Engineering-Praktiken.</p></div><span class="path-state" data-i18n="state_now">JETZT</span></div>
+          <div class="path-item"><span class="path-number">02</span><div><h3 data-i18n="path_2_title">KI verstehen</h3><p data-i18n="path_2_desc">Mathematik, Statistik, Machine Learning und praktische KI-Anwendungen.</p></div><span class="path-state" data-i18n="state_learning">IM AUFBAU</span></div>
+          <div class="path-item"><span class="path-number">03</span><div><h3 data-i18n="path_3_title">Deutsch & Studium</h3><p data-i18n="path_3_desc">Deutsch systematisch lernen und die akademischen Voraussetzungen für ein Informatikstudium in Deutschland erfüllen.</p></div><span class="path-state" data-i18n="state_longterm">LANGFRISTIG</span></div>
+        </div>
       </div>
-      <div class="project-grid" id="projectGrid">
-        <article class="project-card"><span class="project-number">01</span><div class="project-skeleton"></div><h3>Loading GitHub projects…</h3><p>Fetching public repositories.</p></article>
-      </div>
-      <p class="api-note" id="apiNote" data-i18n="apiNote">Projects are loaded from the public GitHub profile. If the API is temporarily unavailable, use the repository link above.</p>
     </section>
 
-    <section class="section-wrap section-block" id="roadmap">
-      <div class="section-heading"><span class="section-index">04 /</span><h2 data-i18n="journeyTitle">Learning trajectory</h2></div>
-      <div class="journey">
-        <div class="journey-line"></div>
-        <article class="journey-item"><span class="journey-dot done"></span><div><span class="journey-state" data-i18n="foundationState">FOUNDATION</span><h3 data-i18n="foundationTitle">Software development fundamentals</h3><p data-i18n="foundationText">Python, Django, SQL, Git, problem solving and building presentable projects.</p></div></article>
-        <article class="journey-item"><span class="journey-dot active"></span><div><span class="journey-state" data-i18n="currentState">CURRENT DIRECTION</span><h3 data-i18n="currentTitle">Deeper engineering practice</h3><p data-i18n="currentText">Improve architecture, testing, security, documentation and deployment through complete projects.</p></div></article>
-        <article class="journey-item"><span class="journey-dot"></span><div><span class="journey-state" data-i18n="nextState">NEXT</span><h3 data-i18n="nextTitle">Artificial intelligence</h3><p data-i18n="nextText">Build a stronger foundation in mathematics, data, machine learning and responsible AI.</p></div></article>
+    <section class="section principles">
+      <div class="wrap principles-inner">
+        <div class="section-kicker"><span>04 /</span><span data-i18n="principles_kicker">ARBEITSWEISE</span></div>
+        <h2 data-i18n="principles_title">Nicht nur Code schreiben.<br><em>Gute Fragen stellen.</em></h2>
+        <div class="principle-grid">
+          <article><span>↗ 01</span><h3 data-i18n="principle_1_title">Neugierig bleiben</h3><p data-i18n="principle_1_desc">Neue Technologien ausprobieren und hinter die Oberfläche schauen.</p></article>
+          <article><span>⌘ 02</span><h3 data-i18n="principle_2_title">Durch Bauen lernen</h3><p data-i18n="principle_2_desc">Ideen in funktionierende Prototypen und nachvollziehbare Projekte verwandeln.</p></article>
+          <article><span>◎ 03</span><h3 data-i18n="principle_3_title">Offen verbessern</h3><p data-i18n="principle_3_desc">Feedback annehmen, Fehler analysieren und Lösungen iterativ verbessern.</p></article>
+        </div>
       </div>
-      <div class="goal-panel"><div><span class="section-index">LONG-TERM GOAL</span><h3 data-i18n="goalTitle">Study, research and build in Germany.</h3><p data-i18n="goalText">Preparing for future academic opportunities in computer science and AI through language learning, strong fundamentals and documented projects.</p></div><div class="goal-mark">DE<span>↗</span></div></div>
     </section>
 
-    <section class="section-wrap section-block contact-section" id="contact">
-      <div class="section-heading"><span class="section-index">05 /</span><h2 data-i18n="contactTitle">Let’s connect</h2></div>
-      <div class="contact-box"><div><p class="kicker" data-i18n="contactKicker">HAVE A PROJECT OR AN OPPORTUNITY?</p><h2 data-i18n="contactHeadline">Let’s build something<br><span class="gradient">meaningful.</span></h2></div><div class="contact-links"><a href="mailto:danialmsj1@gmail.com">danialmsj1@gmail.com ↗</a><a href="https://github.com/Toni618" target="_blank" rel="noopener">github.com/Toni618 ↗</a><a href="https://t.me/toni618projects" target="_blank" rel="noopener">t.me/toni618projects ↗</a></div></div>
+    <section class="section wrap contact-section" id="contact">
+      <div class="section-kicker"><span>05 /</span><span data-i18n="contact_kicker">KONTAKT</span></div>
+      <div class="contact-panel">
+        <div><p class="eyebrow" data-i18n="contact_eyebrow">EINE IDEE, EIN AUSTAUSCH, EIN PROJEKT?</p><h2 data-i18n="contact_title">Lass uns<br><em>ins Gespräch kommen.</em></h2></div>
+        <div class="contact-links">
+          <a href="mailto:danialmsj1@gmail.com"><span>EMAIL</span><strong>danialmsj1@gmail.com</strong><b>↗</b></a>
+          <a href="https://github.com/Toni618" target="_blank" rel="noreferrer"><span>GITHUB</span><strong>github.com/Toni618</strong><b>↗</b></a>
+          <a href="https://t.me/toni618projects" target="_blank" rel="noreferrer"><span>TELEGRAM</span><strong>@toni618projects</strong><b>↗</b></a>
+        </div>
+      </div>
     </section>
   </main>
-  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">T.</span><span>TONI<span class="muted">/</span>LAB</span></a><span data-i18n="footer">Designed and built by Danial Karimi.</span><span>© <span id="year"></span></span></footer>
+
+  <footer class="footer wrap"><a class="wordmark" href="#top"><span class="mark">D<span>.</span></span><span>TONI<span class="wordmark-dash">/</span>LAB</span></a><span data-i18n="footer_note">Mit Neugier gebaut · Weiterlernen ist Teil des Plans.</span><span>© <span id="year"></span> DANIAL KARIMI</span></footer>
 </body>
 </html>

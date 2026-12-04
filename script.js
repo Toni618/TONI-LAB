@@ -1,74 +1,65 @@
 const translations = {
-en:{
-navAbout:"About",navSkills:"Skills",navProjects:"Projects",navJourney:"Journey",navContact:"Contact",
-availability:"OPEN TO LEARNING & COLLABORATION",hello:"HELLO, I'M",role:"Software Developer · Python & AI Enthusiast",
-intro:"I build practical software with Python, Django and SQL, care about clean foundations, and keep expanding toward artificial intelligence.",
-viewWork:"Explore my work",contactMe:"Contact me",scroll:"SCROLL TO EXPLORE",aboutTitle:"Profile",
-aboutLead:"I’m a software developer building a strong, practical foundation in backend development and modern software engineering.",
-aboutText:"My core toolkit includes Python, Django, SQL and Git. I enjoy turning ideas into working applications, understanding how systems fit together, and improving through real projects. My current direction is to deepen my engineering skills and progress toward AI development.",
-locationLabel:"BASE",location:"Germany / International",focusLabel:"CURRENT FOCUS",focus:"Backend · Databases · AI",
-skillsTitle:"Technical toolkit",skillsIntro:"A focused skill set built around practical software development. No artificial skill percentages—just technologies I work with and continue to strengthen.",
-pythonDesc:"Programming fundamentals, application logic, scripting and problem solving.",djangoDesc:"Backend application development and structured web projects.",sqlDesc:"Working with relational data, queries and database concepts.",gitDesc:"Version control, repositories, commits and collaborative workflows.",
-problemTitle:"Problem Solving",problemDesc:"Breaking down tasks, debugging and building solutions step by step.",aiTitle:"Artificial Intelligence",aiDesc:"An active learning direction: exploring AI concepts and practical applications.",learning:"IN PROGRESS",
-projectsTitle:"Selected projects",projectsIntro:"A selection of personal development work. Open each repository to review its code, documentation and current implementation.",allRepos:"All repositories ↗",apiNote:"Projects are loaded from the public GitHub profile. If the API is temporarily unavailable, use the repository link above.",
-journeyTitle:"Learning trajectory",foundationState:"FOUNDATION",foundationTitle:"Software development fundamentals",foundationText:"Python, Django, SQL, Git, problem solving and building presentable projects.",currentState:"CURRENT DIRECTION",currentTitle:"Deeper engineering practice",currentText:"Improve architecture, testing, security, documentation and deployment through complete projects.",nextState:"NEXT",nextTitle:"Artificial intelligence",nextText:"Build a stronger foundation in mathematics, data, machine learning and responsible AI.",
-goalTitle:"Study, research and build in Germany.",goalText:"Preparing for future academic opportunities in computer science and AI through language learning, strong fundamentals and documented projects.",
-contactTitle:"Let’s connect",contactKicker:"HAVE A PROJECT OR AN OPPORTUNITY?",contactHeadline:"Let’s build something<br><span class=\"gradient\">meaningful.</span>",footer:"Designed and built by Danial Karimi."
+de:{
+nav_about:"Über mich",nav_work:"Projekte",nav_path:"Lernweg",nav_contact:"Kontakt",open_to_learn:"Offen für Lernen",
+hero_eyebrow:"PERSÖNLICHES ENTWICKLER-LABOR · DEUTSCHLAND",hero_hi:"Ich bin",hero_role:"Softwareentwickler in Entwicklung. Mit Python, Django und einer wachsenden Leidenschaft für künstliche Intelligenz.",hero_intro:"Ich lerne, indem ich echte Dinge baue: kleine Experimente, größere Anwendungen und Projekte, die zeigen, wie ich denke und Probleme löse.",see_projects:"Alle Projekte ansehen",hero_meta:"Neugier als Betriebssystem",
+about_kicker:"PROFIL",about_title:"Technik verstehen.<br><em>Dinge möglich machen.</em>",about_p1:"Ich bin Danial Karimi, ein Schüler mit großem Interesse an Softwareentwicklung und künstlicher Intelligenz. Mein aktueller Schwerpunkt liegt auf Python, Django, Datenbanken und sauberer Projektarbeit.",about_p2:"Mich motiviert nicht nur, dass etwas funktioniert — ich möchte verstehen, warum es funktioniert, wie man es verbessert und wie daraus ein nützliches Produkt wird.",fact_location:"STANDORT",fact_location_value:"Deutschland / Iran",fact_focus:"FOKUS",fact_goal:"LANGFRISTIGES ZIEL",fact_goal_value:"Informatik / KI studieren",
+work_kicker:"PROJEKTARCHIV",work_title:"Alles, was ich<br><em>gebaut habe.</em>",work_desc:"Kein künstliches „Best of“. Hier erscheinen alle öffentlichen Repositories meines GitHub-Accounts — vom kleinen Experiment bis zur größeren Anwendung.",repo_count_label:"öffentliche Repositories",search_placeholder:"Projekt suchen …",sort_updated:"Zuletzt aktualisiert",sort_created:"Neueste zuerst",sort_stars:"Meiste Stars",sort_name:"Name A–Z",loading:"GitHub-Projekte werden geladen …",repo_note:"Die Liste wird live über die öffentliche GitHub-API geladen. Angezeigt werden öffentliche Repositories von Toni618; private Projekte sind nicht sichtbar.",github_all:"Alle Repositories auf GitHub öffnen",
+path_kicker:"LERNWEG",path_title:"Noch am Anfang.<br><em>Mit klarem Kurs.</em>",path_intro:"Ich sehe Lernen als langfristiges Projekt. Mein Ziel ist es, eine solide Grundlage in Informatik aufzubauen und mich Schritt für Schritt auf ein späteres Studium in Deutschland vorzubereiten.",path_1_title:"Fundament festigen",path_1_desc:"Python, Django, SQL, Algorithmen, Datenstrukturen und Software-Engineering-Praktiken.",path_2_title:"KI verstehen",path_2_desc:"Mathematik, Statistik, Machine Learning und praktische KI-Anwendungen.",path_3_title:"Deutsch & Studium",path_3_desc:"Deutsch systematisch lernen und die akademischen Voraussetzungen für ein Informatikstudium in Deutschland erfüllen.",state_now:"JETZT",state_learning:"IM AUFBAU",state_longterm:"LANGFRISTIG",
+principles_kicker:"ARBEITSWEISE",principles_title:"Nicht nur Code schreiben.<br><em>Gute Fragen stellen.</em>",principle_1_title:"Neugierig bleiben",principle_1_desc:"Neue Technologien ausprobieren und hinter die Oberfläche schauen.",principle_2_title:"Durch Bauen lernen",principle_2_desc:"Ideen in funktionierende Prototypen und nachvollziehbare Projekte verwandeln.",principle_3_title:"Offen verbessern",principle_3_desc:"Feedback annehmen, Fehler analysieren und Lösungen iterativ verbessern.",
+contact_kicker:"KONTAKT",contact_eyebrow:"EINE IDEE, EIN AUSTAUSCH, EIN PROJEKT?",contact_title:"Lass uns<br><em>ins Gespräch kommen.</em>",footer_note:"Mit Neugier gebaut · Weiterlernen ist Teil des Plans.",empty:"Keine passenden Projekte gefunden.",error:"GitHub-Projekte konnten gerade nicht geladen werden.",private:"Privat",fork:"Fork",stars:"Stars",updated:"Aktualisiert",view:"Repository öffnen"
 },
 fa:{
-navAbout:"درباره من",navSkills:"مهارت‌ها",navProjects:"پروژه‌ها",navJourney:"مسیر یادگیری",navContact:"ارتباط",
-availability:"آماده یادگیری و همکاری",hello:"سلام، من هستم",role:"توسعه‌دهنده نرم‌افزار · علاقه‌مند به پایتون و هوش مصنوعی",
-intro:"با Python، Django و SQL نرم‌افزارهای کاربردی می‌سازم، به اصول درست مهندسی نرم‌افزار اهمیت می‌دهم و مسیرم را به‌سمت هوش مصنوعی گسترش می‌دهم.",
-viewWork:"مشاهده پروژه‌ها",contactMe:"ارتباط با من",scroll:"برای کاوش بیشتر اسکرول کنید",aboutTitle:"معرفی",
-aboutLead:"من توسعه‌دهنده نرم‌افزارم و روی ساخت پایه‌ای قوی و عملی در توسعه بک‌اند و مهندسی نرم‌افزار تمرکز دارم.",
-aboutText:"ابزارهای اصلی من Python، Django، SQL و Git هستند. از تبدیل ایده‌ها به برنامه‌های قابل اجرا، شناخت ارتباط اجزای سیستم و پیشرفت از طریق پروژه‌های واقعی لذت می‌برم. مسیر فعلی‌ام عمیق‌تر کردن مهارت‌های مهندسی و حرکت به‌سمت توسعه هوش مصنوعی است.",
-locationLabel:"موقعیت",location:"آلمان / بین‌المللی",focusLabel:"تمرکز فعلی",focus:"بک‌اند · پایگاه داده · هوش مصنوعی",
-skillsTitle:"جعبه‌ابزار فنی",skillsIntro:"مجموعه‌ای متمرکز از مهارت‌ها برای توسعه نرم‌افزار کاربردی؛ بدون درصدهای ساختگی، فقط فناوری‌هایی که با آن‌ها کار می‌کنم و پیوسته تقویتشان می‌کنم.",
-pythonDesc:"مبانی برنامه‌نویسی، منطق برنامه، اسکریپت‌نویسی و حل مسئله.",djangoDesc:"توسعه برنامه‌های بک‌اند و پروژه‌های وب ساختاریافته.",sqlDesc:"کار با داده‌های رابطه‌ای، کوئری‌ها و مفاهیم پایگاه داده.",gitDesc:"کنترل نسخه، مخازن، کامیت‌ها و گردش‌کار توسعه تیمی.",
-problemTitle:"حل مسئله",problemDesc:"تقسیم مسئله به بخش‌های کوچک، اشکال‌زدایی و ساخت راه‌حل مرحله‌به‌مرحله.",aiTitle:"هوش مصنوعی",aiDesc:"مسیر یادگیری فعال: آشنایی عمیق‌تر با مفاهیم AI و کاربردهای عملی آن.",learning:"در حال یادگیری",
-projectsTitle:"پروژه‌های منتخب",projectsIntro:"نمونه‌ای از فعالیت‌های برنامه‌نویسی شخصی. برای بررسی کد، مستندات و وضعیت واقعی هر پروژه وارد مخزن آن شوید.",allRepos:"همه مخازن ↗",apiNote:"پروژه‌ها از پروفایل عمومی GitHub دریافت می‌شوند. اگر API موقتاً در دسترس نبود، از لینک همه مخازن استفاده کنید.",
-journeyTitle:"مسیر پیشرفت",foundationState:"پایه‌های تثبیت‌شده",foundationTitle:"مبانی توسعه نرم‌افزار",foundationText:"Python، Django، SQL، Git، حل مسئله و ساخت پروژه‌های قابل ارائه.",currentState:"تمرکز فعلی",currentTitle:"تجربه عمیق‌تر مهندسی",currentText:"تقویت معماری، تست، امنیت، مستندسازی و استقرار با ساخت پروژه‌های کامل.",nextState:"گام بعدی",nextTitle:"هوش مصنوعی",nextText:"ساخت پایه‌ای قوی‌تر در ریاضیات، داده، یادگیری ماشین و هوش مصنوعی مسئولانه.",
-goalTitle:"تحصیل، پژوهش و ساخت فناوری در آلمان.",goalText:"آماده‌شدن برای فرصت‌های تحصیلی آینده در علوم کامپیوتر و هوش مصنوعی از راه یادگیری زبان، تقویت مبانی و مستندسازی پروژه‌ها.",
-contactTitle:"در ارتباط باشیم",contactKicker:"پروژه یا فرصت همکاری دارید؟",contactHeadline:"بیایید چیزی<br><span class=\"gradient\">ارزشمند بسازیم.</span>",footer:"طراحی و توسعه توسط دانیال کریمی."
-}};
-let lang = localStorage.getItem("toni-lang") || "de";
-const german = {...translations.en,
-navAbout:"Profil",navSkills:"Kompetenzen",navProjects:"Projekte",navJourney:"Entwicklung",navContact:"Kontakt",
-availability:"OFFEN FÜR LERNEN & ZUSAMMENARBEIT",hello:"HALLO, ICH BIN",role:"Softwareentwickler · Python- & KI-Enthusiast",
-intro:"Ich entwickle praktische Software mit Python, Django und SQL, lege Wert auf solide Grundlagen und vertiefe meinen Weg in Richtung künstliche Intelligenz.",
-viewWork:"Projekte ansehen",contactMe:"Kontakt",scroll:"WEITER ENTDECKEN",aboutTitle:"Profil",
-aboutLead:"Ich bin Softwareentwickler und baue ein starkes, praxisorientiertes Fundament in der Backend-Entwicklung und modernen Softwaretechnik auf.",
-aboutText:"Zu meinen Kerntechnologien gehören Python, Django, SQL und Git. Ich setze Ideen gern in funktionierende Anwendungen um, beschäftige mich mit dem Zusammenspiel von Systemen und entwickle mich durch praktische Projekte weiter. Mein aktueller Schwerpunkt liegt auf vertieften Engineering-Kenntnissen und dem Weg zur KI-Entwicklung.",
-locationLabel:"STANDORT",location:"Deutschland / International",focusLabel:"AKTUELLER FOKUS",focus:"Backend · Datenbanken · KI",
-skillsTitle:"Technischer Werkzeugkasten",skillsIntro:"Ein fokussiertes Kompetenzprofil für praktische Softwareentwicklung. Keine künstlichen Prozentwerte – nur Technologien, mit denen ich arbeite und die ich weiter vertiefe.",
-pythonDesc:"Programmiergrundlagen, Anwendungslogik, Skripting und Problemlösung.",djangoDesc:"Backend-Entwicklung und strukturierte Webanwendungen.",sqlDesc:"Relationale Daten, Abfragen und Datenbankkonzepte.",gitDesc:"Versionskontrolle, Repositories, Commits und Entwicklungsabläufe.",
-problemTitle:"Problemlösung",problemDesc:"Aufgaben strukturieren, Fehler analysieren und Lösungen Schritt für Schritt entwickeln.",aiTitle:"Künstliche Intelligenz",aiDesc:"Aktueller Lernschwerpunkt: KI-Konzepte und praktische Anwendungen kennenlernen.",learning:"IN LERNPHASE",
-projectsTitle:"Ausgewählte Projekte",projectsIntro:"Eine Auswahl persönlicher Entwicklungsprojekte. In den Repositories finden Sie Quellcode, Dokumentation und den aktuellen Entwicklungsstand.",allRepos:"Alle Repositories ↗",apiNote:"Projekte werden aus dem öffentlichen GitHub-Profil geladen. Bei vorübergehenden API-Problemen nutzen Sie bitte den Link zu allen Repositories.",
-journeyTitle:"Lern- und Entwicklungsweg",foundationState:"GRUNDLAGEN",foundationTitle:"Grundlagen der Softwareentwicklung",foundationText:"Python, Django, SQL, Git, Problemlösung und vorzeigbare Projekte.",currentState:"AKTUELLER SCHWERPUNKT",currentTitle:"Vertiefte Engineering-Praxis",currentText:"Architektur, Tests, Sicherheit, Dokumentation und Deployment anhand vollständiger Projekte verbessern.",nextState:"ALS NÄCHSTES",nextTitle:"Künstliche Intelligenz",nextText:"Fundierte Kenntnisse in Mathematik, Daten, Machine Learning und verantwortungsvoller KI aufbauen.",
-goalTitle:"In Deutschland studieren, forschen und entwickeln.",goalText:"Vorbereitung auf zukünftige akademische Möglichkeiten in Informatik und KI durch Sprachenlernen, solide Grundlagen und dokumentierte Projekte.",
-contactTitle:"Kontakt aufnehmen",contactKicker:"SIE HABEN EIN PROJEKT ODER EINE MÖGLICHKEIT?",contactHeadline:"Lassen Sie uns etwas<br><span class=\"gradient\">Bedeutendes schaffen.</span>",footer:"Entworfen und entwickelt von Danial Karimi."
+nav_about:"درباره من",nav_work:"پروژه‌ها",nav_path:"مسیر یادگیری",nav_contact:"ارتباط",open_to_learn:"همیشه در حال یادگیری",
+hero_eyebrow:"آزمایشگاه شخصی توسعه نرم‌افزار · آلمان",hero_hi:"من",hero_role:"توسعه‌دهنده‌ای در مسیر رشد؛ با پایتون، جنگو و علاقه‌ای روزافزون به هوش مصنوعی.",hero_intro:"با ساختن چیزهای واقعی یاد می‌گیرم: از آزمایش‌های کوچک تا برنامه‌های بزرگ‌تر؛ پروژه‌هایی که شیوه فکر کردن و حل مسئله‌ام را نشان می‌دهند.",see_projects:"دیدن تمام پروژه‌ها",hero_meta:"کنجکاوی، سیستم‌عامل من است",
+about_kicker:"پروفایل",about_title:"فهمیدن فناوری.<br><em>ممکن کردن ایده‌ها.</em>",about_p1:"من دانیال کریمی هستم؛ دانش‌آموزی علاقه‌مند به توسعه نرم‌افزار و هوش مصنوعی. تمرکز فعلی من پایتون، جنگو، پایگاه داده و ساخت پروژه‌های اصولی است.",about_p2:"فقط کار کردن برنامه برایم کافی نیست؛ می‌خواهم بفهمم چرا کار می‌کند، چطور بهتر می‌شود و چگونه می‌توان از آن محصولی مفید ساخت.",fact_location:"موقعیت",fact_location_value:"آلمان / ایران",fact_focus:"تمرکز",fact_goal:"هدف بلندمدت",fact_goal_value:"تحصیل علوم کامپیوتر و هوش مصنوعی",
+work_kicker:"آرشیو پروژه‌ها",work_title:"هر چیزی که<br><em>ساخته‌ام.</em>",work_desc:"اینجا بخش منتخب یا گلچین نداریم. تمام مخازن عمومی حساب GitHub من، از آزمایش‌های کوچک تا برنامه‌های بزرگ‌تر، نمایش داده می‌شوند.",repo_count_label:"مخزن عمومی",search_placeholder:"جست‌وجوی پروژه…",sort_updated:"آخرین به‌روزرسانی",sort_created:"جدیدترین",sort_stars:"بیشترین ستاره",sort_name:"نام A تا Z",loading:"در حال دریافت پروژه‌ها از GitHub…",repo_note:"فهرست به‌صورت زنده از API عمومی گیت‌هاب دریافت می‌شود. فقط مخازن عمومی Toni618 قابل نمایش‌اند؛ پروژه‌های خصوصی دیده نمی‌شوند.",github_all:"مشاهده همه مخازن در GitHub",
+path_kicker:"مسیر یادگیری",path_title:"در ابتدای مسیرم؛<br><em>با مقصدی روشن.</em>",path_intro:"یادگیری را یک پروژه بلندمدت می‌بینم. هدفم ساختن پایه‌ای قوی در علوم کامپیوتر و آماده شدن قدم‌به‌قدم برای تحصیل دانشگاهی در آلمان است.",path_1_title:"تقویت پایه‌ها",path_1_desc:"پایتون، جنگو، SQL، الگوریتم‌ها، ساختمان داده و اصول مهندسی نرم‌افزار.",path_2_title:"درک هوش مصنوعی",path_2_desc:"ریاضی، آمار، یادگیری ماشین و کاربردهای عملی هوش مصنوعی.",path_3_title:"زبان آلمانی و دانشگاه",path_3_desc:"یادگیری منظم زبان آلمانی و آماده شدن برای شرایط تحصیل علوم کامپیوتر در آلمان.",state_now:"اکنون",state_learning:"در حال یادگیری",state_longterm:"بلندمدت",
+principles_kicker:"روش کار",principles_title:"فقط کدنویسی نه؛<br><em>پرسیدن سؤال‌های بهتر.</em>",principle_1_title:"کنجکاو ماندن",principle_1_desc:"فناوری‌های تازه را امتحان می‌کنم و به پشتِ ظاهرشان سرک می‌کشم.",principle_2_title:"یادگیری با ساختن",principle_2_desc:"ایده‌ها را به نمونه‌های واقعی و پروژه‌هایی قابل بررسی تبدیل می‌کنم.",principle_3_title:"بهبود مداوم",principle_3_desc:"بازخورد می‌گیرم، خطاها را بررسی می‌کنم و راه‌حل‌ها را مرحله‌به‌مرحله بهتر می‌کنم.",
+contact_kicker:"ارتباط",contact_eyebrow:"ایده‌ای داری؟ دوست داری گفت‌وگو کنیم؟",contact_title:"بیایید<br><em>در ارتباط باشیم.</em>",footer_note:"ساخته‌شده با کنجکاوی · یادگیری ادامه دارد.",empty:"پروژه‌ای با این جست‌وجو پیدا نشد.",error:"در حال حاضر دریافت پروژه‌ها از GitHub ممکن نشد.",private:"خصوصی",fork:"فورک",stars:"ستاره",updated:"به‌روزرسانی",view:"باز کردن مخزن"
+},
+en:{
+nav_about:"About",nav_work:"Projects",nav_path:"Learning path",nav_contact:"Contact",open_to_learn:"Always learning",
+hero_eyebrow:"PERSONAL DEVELOPER LAB · GERMANY",hero_hi:"I am",hero_role:"A developing software builder working with Python and Django, with a growing interest in artificial intelligence.",hero_intro:"I learn by building real things: small experiments, larger applications, and projects that show how I think and solve problems.",see_projects:"Explore all projects",hero_meta:"Curiosity is my operating system",
+about_kicker:"PROFILE",about_title:"Understand technology.<br><em>Make ideas possible.</em>",about_p1:"I’m Danial Karimi, a student interested in software development and artificial intelligence. My current focus is Python, Django, databases, and building well-structured projects.",about_p2:"It is not enough for me that something works. I want to understand why it works, how it can improve, and how it can become a useful product.",fact_location:"LOCATION",fact_location_value:"Germany / Iran",fact_focus:"FOCUS",fact_goal:"LONG-TERM GOAL",fact_goal_value:"Study computer science / AI",
+work_kicker:"PROJECT ARCHIVE",work_title:"Everything I’ve<br><em>built so far.</em>",work_desc:"No artificial “featured projects” section. Every public repository from my GitHub account appears here, from small experiments to larger applications.",repo_count_label:"public repositories",search_placeholder:"Search projects…",sort_updated:"Recently updated",sort_created:"Newest first",sort_stars:"Most stars",sort_name:"Name A–Z",loading:"Loading projects from GitHub…",repo_note:"This list is loaded live from the public GitHub API. It includes public repositories from Toni618; private projects are not visible.",github_all:"Open all repositories on GitHub",
+path_kicker:"LEARNING PATH",path_title:"At the beginning.<br><em>With a clear direction.</em>",path_intro:"I see learning as a long-term project. My goal is to build a strong computer science foundation and prepare step by step for future university studies in Germany.",path_1_title:"Strengthen the fundamentals",path_1_desc:"Python, Django, SQL, algorithms, data structures, and software engineering practices.",path_2_title:"Understand AI",path_2_desc:"Mathematics, statistics, machine learning, and practical AI applications.",path_3_title:"German & university",path_3_desc:"Learn German systematically and meet the academic requirements for studying computer science in Germany.",state_now:"NOW",state_learning:"IN PROGRESS",state_longterm:"LONG TERM",
+principles_kicker:"HOW I WORK",principles_title:"More than writing code.<br><em>Asking better questions.</em>",principle_1_title:"Stay curious",principle_1_desc:"Explore new technologies and look beneath the surface.",principle_2_title:"Learn by building",principle_2_desc:"Turn ideas into working prototypes and projects others can inspect.",principle_3_title:"Improve openly",principle_3_desc:"Welcome feedback, investigate mistakes, and improve solutions iteratively.",
+contact_kicker:"CONTACT",contact_eyebrow:"AN IDEA, A CONVERSATION, A PROJECT?",contact_title:"Let’s<br><em>start a conversation.</em>",footer_note:"Built with curiosity · Learning is part of the plan.",empty:"No matching projects found.",error:"Could not load GitHub projects right now.",private:"Private",fork:"Fork",stars:"Stars",updated:"Updated",view:"Open repository"
+}
 };
-translations.de = german;
-function setLanguage(next){
- lang=next;localStorage.setItem("toni-lang",lang);
- document.documentElement.lang=lang;document.documentElement.dir=lang==="fa"?"rtl":"ltr";
- document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(translations[lang][key])el.innerHTML=translations[lang][key]});
- document.getElementById("langToggle").textContent=lang==="fa"?"DE":lang==="de"?"فا":"DE";
+let currentLang='de', allRepos=[];
+const $=s=>document.querySelector(s);
+function setLanguage(lang){
+ currentLang=lang;const t=translations[lang];document.documentElement.lang=lang;document.documentElement.dir=lang==='fa'?'rtl':'ltr';document.body.dir=lang==='fa'?'rtl':'ltr';
+ document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;if(t[k]!==undefined)el.innerHTML=t[k]});
+ document.querySelectorAll('[data-i18n-placeholder]').forEach(el=>{const k=el.dataset.i18nPlaceholder;if(t[k])el.placeholder=t[k]});
+ $('#lang-switch').textContent=lang==='de'?'FA':lang==='fa'?'EN':'DE';renderRepos();
 }
-document.getElementById("langToggle").addEventListener("click",()=>setLanguage(lang==="fa"?"de":"fa"));
-setLanguage(lang);
-document.getElementById("year").textContent=new Date().getFullYear();
-
-const featured=["Vyor","trading-agent","TONI-LAB","QuantumForge","VAQTARA","EDUVERSE"];
-const grid=document.getElementById("projectGrid");
-const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-function renderProjects(repos){
- const selected=repos.filter(r=>featured.some(n=>r.name.toLowerCase()===n.toLowerCase()));
- const list=(selected.length?selected:repos.filter(r=>!r.fork)).slice(0,6);
- if(!list.length)throw new Error("No public repositories found");
- grid.innerHTML=list.map((r,i)=>`<article class="project-card"><span class="project-number">${String(i+1).padStart(2,"0")} / ${esc(r.language||"PROJECT")}</span><a class="project-link" href="${esc(r.html_url)}" target="_blank" rel="noopener" aria-label="Open ${esc(r.name)}">↗</a><h3>${esc(r.name)}</h3><p>${esc(r.description||"Personal software development project. See the repository for implementation details.")}</p><div class="project-meta">${r.language?`<span class="chip">${esc(r.language)}</span>`:""}<span class="chip">${r.stargazers_count||0} ★</span><span class="chip">${r.fork?"Fork":"Public repo"}</span></div></article>`).join("");
+$('#lang-switch').addEventListener('click',()=>setLanguage(currentLang==='de'?'fa':currentLang==='fa'?'en':'de'));
+$('#year').textContent=new Date().getFullYear();
+function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function relativeDate(date){const d=Math.max(0,Math.floor((Date.now()-new Date(date).getTime())/86400000));return currentLang==='fa'?`${d} روز پیش`:currentLang==='de'?`vor ${d} Tagen`:`${d} days ago`;}
+function renderRepos(){
+ const t=translations[currentLang],q=($('#repo-search').value||'').trim().toLowerCase(),sort=$('#repo-sort').value;
+ let list=allRepos.filter(r=>!r.fork && (r.name+' '+(r.description||'')+' '+(r.language||'')).toLowerCase().includes(q));
+ // Show every public repository, including forks: no featured/pinned subset.
+ list=allRepos.filter(r=>(r.name+' '+(r.description||'')+' '+(r.language||'')).toLowerCase().includes(q));
+ list.sort((a,b)=>sort==='created'?new Date(b.created_at)-new Date(a.created_at):sort==='stars'?b.stargazers_count-a.stargazers_count:sort==='name'?a.name.localeCompare(b.name):new Date(b.updated_at)-new Date(a.updated_at));
+ $('#repo-count').textContent=allRepos.length;
+ $('#repo-grid').innerHTML=list.map(r=>`<article class="repo-card"><div class="repo-card-top"><span>${r.fork?t.fork:'REPOSITORY'}</span><span>★ ${r.stargazers_count||0}</span></div><h3>${esc(r.name)}</h3><p>${esc(r.description||'')}</p><div class="repo-bottom"><span class="repo-lang">${esc(r.language||'OPEN SOURCE')}</span><a class="repo-link" href="${esc(r.html_url)}" target="_blank" rel="noreferrer">${t.view} ↗</a></div></article>`).join('');
+ if(!list.length)$('#repo-grid').innerHTML=`<div class="repo-status">${t.empty}</div>`;
 }
-fetch("https://api.github.com/users/Toni618/repos?sort=updated&per_page=100")
- .then(r=>{if(!r.ok)throw new Error("GitHub API unavailable");return r.json()})
- .then(data=>renderProjects(data))
- .catch(()=>{grid.innerHTML=`<article class="project-card"><span class="project-number">GITHUB</span><h3>Explore my repositories</h3><p>Browse my public code, projects and documentation on GitHub.</p><div class="project-meta"><span class="chip">Python</span><span class="chip">Open source</span></div><a class="project-link" href="https://github.com/Toni618?tab=repositories" target="_blank" rel="noopener">↗</a></article>`});
+async function loadRepos(){
+ const status=$('#repo-status');
+ try{
+  let page=1,items=[];
+  while(page<=5){
+   const res=await fetch(`https://api.github.com/users/Toni618/repos?per_page=100&page=${page}&sort=updated`,{headers:{'Accept':'application/vnd.github+json'}});
+   if(!res.ok)throw new Error('GitHub API '+res.status);
+   const batch=await res.json();items=items.concat(batch);if(batch.length<100)break;page++;
+  }
+  allRepos=items;status.hidden=true;renderRepos();
+ }catch(e){status.textContent=translations[currentLang].error;status.hidden=false;$('#repo-grid').innerHTML='';}
+}
+$('#repo-search').addEventListener('input',renderRepos);$('#repo-sort').addEventListener('change',renderRepos);
+setLanguage('de');loadRepos();
